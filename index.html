@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Trading Journal</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0a0e16"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="icon-192.png"></head>
+<body><div class="w">
+<h1>Trading Journal <span class="mu" id="sub" style="font-size:12px;font-weight:400"></span></h1><select id="pf" onchange="swp(this.value)" style="margin-top:8px"><option value="live">Akun Live</option><option value="cent">Akun Cent (USC)</option><option value="backtest">Backtest</option></select><button class="eye" id="eye" onclick="tgH()">👁</button>
+<nav id="nav"></nav>
+<details class="c"><summary>Filter tanggal, pair, sesi, strategi</summary><div class="fg">
+<label>Dari<input type="date" id="ff" onchange="render()"></label><label>Sampai<input type="date" id="ft" onchange="render()"></label>
+<label>Pair<select id="fp" onchange="render()"></select></label><label>Sesi<select id="fs" onchange="render()"></select></label><label>Strategi<select id="fy" onchange="render()"></select></label></div></details>
+<main id="m"></main></div>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body></html>
