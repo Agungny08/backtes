@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0a0e16"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body><div class="w">
-<h1>Trading Journal <span class="mu" id="sub" style="font-size:12px;font-weight:400"></span></h1><select id="pf" onchange="swp(this.value)" style="margin-top:8px"><option value="live">Akun Live</option><option value="cent">Akun Cent (USC)</option><option value="backtest">Backtest</option></select><button class="eye" id="eye" onclick="tgH()">👁</button>
+<header class="top"><div><h1>Jurnal <span class="mu" id="sub" style="font-size:12px;font-weight:400"></span></h1><select id="pf" onchange="swp(this.value)"><option value="live">Akun Live</option><option value="cent">Akun Cent (USC)</option><option value="backtest">Backtest</option></select></div><button class="eye" id="eye" onclick="tgH()" aria-label="Sembunyikan saldo"></button></header>
 <nav id="nav"></nav>
 <details class="c"><summary>Filter tanggal, pair, sesi, strategi</summary><div class="fg">
 <label>Dari<input type="date" id="ff" onchange="render()"></label><label>Sampai<input type="date" id="ft" onchange="render()"></label>
